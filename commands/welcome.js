@@ -15,7 +15,7 @@ const ALLOWED_ROLE_IDS = [
 
 module.exports = {
     data: new SlashCommandBuilder()
-        .setName('example')
+        .setName('welcome')
         .setDescription('Sends an introduction to the Vigils of Etrea'),
 
     async execute(interaction) {
