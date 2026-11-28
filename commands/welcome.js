@@ -6,7 +6,8 @@ const {
     SeparatorBuilder,
     SeparatorSpacingSize,
     MessageFlags,
-    PermissionFlagsBits
+    PermissionFlagsBits,
+    AllowedMentionsTypes
 } = require('discord.js');
 
 const ALLOWED_ROLE_IDS = [
@@ -92,7 +93,10 @@ module.exports = {
 
         await interaction.reply({
             components: [container],
-            flags: MessageFlags.IsComponentsV2
+            flags: MessageFlags.IsComponentsV2,
+            allowedMentions: {
+                parse: []
+            }
         });
     }
 };
